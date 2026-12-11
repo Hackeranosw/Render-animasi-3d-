@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: sed -i 's/libasound2/libasound2t64/g' scripts/setup_codespace.sh && npm run setup:codespace
+      - run: - run: sed -i 's/libasound2/libasound2t64/g' scripts/setup_codespace.sh && npm run setup:codespace
       - run: npm run render:codespace
       - uses: actions/upload-artifact@v4
         with:
