@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: 20
       - run: npm run setup:codespace
-      - run: npm run render:codespace
+      - run: sed -i 's/--scale=0.6667/--scale=0.5/g' scripts/render_codespace.sh && npm run render:codespace
       - uses: actions/upload-artifact@v4
         with:
           name: upacara-terakhir-mp4
