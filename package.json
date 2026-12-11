@@ -1,0 +1,37 @@
+{
+  "name": "upacara-terakhir-3d",
+  "version": "1.1.0",
+  "description": "Animasi 3D Horor 'Upacara Terakhir' — Remotion + Three.js (GitHub Codespaces Ready)",
+  "private": true,
+  "scripts": {
+    "setup:codespace": "bash scripts/setup_codespace.sh",
+    "studio": "npx remotion studio src/index.ts --port=3000",
+    "preview:f60": "npx remotion still src/index.ts UpacaraTerakhir out/preview_f60.png --frame=60 --gl=swangle",
+    "preview:f1500": "npx remotion still src/index.ts UpacaraTerakhir out/preview_f1500.png --frame=1500 --gl=swangle",
+    "preview:f4050": "npx remotion still src/index.ts UpacaraTerakhir out/preview_f4050.png --frame=4050 --gl=swangle",
+    "render": "npx remotion render src/index.ts UpacaraTerakhir out/upacara-terakhir.mp4 --codec=h264 --pixel-format=yuv420p --crf=18 --gl=swangle",
+    "render:codespace": "bash scripts/render_codespace.sh",
+    "render:gpu": "npx remotion render src/index.ts UpacaraTerakhir out/upacara-terakhir.mp4 --codec=h264 --pixel-format=yuv420p --crf=18 --gl=angle",
+    "render:part1": "npx remotion render src/index.ts UpacaraTerakhir out/part1.mp4 --frames=0-1404 --codec=h264 --pixel-format=yuv420p --crf=18 --gl=swangle",
+    "render:part2": "npx remotion render src/index.ts UpacaraTerakhir out/part2.mp4 --frames=1405-2809 --codec=h264 --pixel-format=yuv420p --crf=18 --gl=swangle",
+    "render:part3": "npx remotion render src/index.ts UpacaraTerakhir out/part3.mp4 --frames=2810-4213 --codec=h264 --pixel-format=yuv420p --crf=18 --gl=swangle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@react-three/postprocessing": "2.16.3",
+    "@remotion/cli": "4.0.220",
+    "@remotion/three": "4.0.220",
+    "postprocessing": "6.36.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.220",
+    "three": "0.168.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.168.0",
+    "typescript": "5.5.4"
+  }
+}
